@@ -1,0 +1,9 @@
+.h1{
+    background-color: yellowgreen;
+    color:black;
+    align-content: center;
+    padding: 10px;
+    text-align: center;
+    display:flex;
+    
+}
